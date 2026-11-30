@@ -928,5 +928,24 @@
       "TJPE"
     ],
     "descricao": "Modelo de decisão que, após o encerramento da instrução e a abertura de vista para memoriais, constata que o assistente de acusação habilitado não foi intimado (apenas o Ministério Público e a defesa o foram), sana a omissão antes da sentença e determina a intimação das advogadas do assistente para alegações finais em 5 dias, com nova vista à defesa para novas alegações ou ratificação, certidão de antecedentes e conclusão para sentença."
+  },
+  {
+    "filename": "DECISAO_INDEFERIMENTO_PREVENTIVA_VIOLACAO_MONITORAMENTO_CRIME_PATRIMONIAL_SEM_VIOLENCIA.md",
+    "tags": [
+      "decisão",
+      "indeferimento",
+      "prisão preventiva",
+      "monitoramento eletrônico",
+      "descumprimento de cautelar",
+      "violação por fim de bateria",
+      "CEMER",
+      "crime patrimonial sem violência",
+      "proporcionalidade",
+      "contraditório prévio",
+      "art. 282, § 3º, do CPP",
+      "art. 282, § 4º, do CPP",
+      "TJPE"
+    ],
+    "descricao": "Modelo de decisão que indefere, por ora, pedido de prisão preventiva fundado em violações do monitoramento eletrônico (como fim de bateria noticiado pelo CEMER), em crime patrimonial sem violência ou grave ameaça, de pequeno valor e com bem restituído, quando a liberdade foi concedida na custódia a pedido do próprio MP e não há fato delitivo superveniente à soltura. Posicionamento do juízo: proporcionalidade e contraditório prévio da Defesa (art. 282, § 3º, do CPP) e informações técnicas completas sobre o equipamento antes de decretar a prisão."
   }
 ]
