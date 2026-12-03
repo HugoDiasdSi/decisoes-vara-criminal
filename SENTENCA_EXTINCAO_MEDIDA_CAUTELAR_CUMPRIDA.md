@@ -17,7 +17,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "relatorio",
-      "conteudo_base": "Cuida-se de medida cautelar de {TIPO_DE_MEDIDA_CAUTELAR} cujo objeto fora cumprido.\n\nÉ, в apertada síntese, o relatório. Decido."
+      "conteudo_base": "Cuida-se de medida cautelar de {TIPO_DE_MEDIDA_CAUTELAR} cujo objeto fora cumprido.\n\nÉ, em apertada síntese, o relatório. Decido."
     },
     {
       "tipo": "fixo",

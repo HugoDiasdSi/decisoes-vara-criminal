@@ -17,7 +17,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "relatorio_renuncia_mandato",
-      "conteudo_base": "Compulsando os autos, verifico que o advogado constituído pelo acusado {NOME_ACUSADO}, {NOME_ADVOGADO}, requereu a renúncia ao mandato (ID {ID_PETICAO_RENUNCIA}).\n\nTodavia, observo que o causídico не se desincumbiu do dever de provar que cientificou o mandante de sua abdicação, com vistas a permitir a nomeação de novo procurador, como determina o comando legal do art. 112 do Código de Processo Civil."
+      "conteudo_base": "Compulsando os autos, verifico que o advogado constituído pelo acusado {NOME_ACUSADO}, {NOME_ADVOGADO}, requereu a renúncia ao mandato (ID {ID_PETICAO_RENUNCIA}).\n\nTodavia, observo que o causídico não se desincumbiu do dever de provar que cientificou o mandante de sua abdicação, com vistas a permitir a nomeação de novo procurador, como determina o comando legal do art. 112 do Código de Processo Civil."
     },
     {
       "tipo": "adaptavel",

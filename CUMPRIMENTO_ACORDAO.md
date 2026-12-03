@@ -16,8 +16,9 @@
   "instrucao_llm": "Gerar decisão judicial com base nos blocos a seguir. Blocos 'fixo' devem ser reproduzidos literalmente. Blocos 'adaptavel' devem ser usados como base, e o conteúdo adaptado ao caso concreto. Blocos 'condicional' só devem ser incluídos se a condição descrita no 'identificador' ou 'descricao' for aplicável, e seu conteúdo deve ser adaptado.",
   "estrutura_decisao": [
     {
-      "tipo": "Adaptavel",
-      "conteudo": "Cumpra-se o acórdão proferido nos autos.{ID_ACŔDÃO}"
+      "tipo": "adaptavel",
+      "identificador": "cumprimento_acordao",
+      "conteudo_base": "Cumpra-se o acórdão proferido nos autos (ID {ID_ACORDAO})."
     },
     {
       "tipo": "condicional",

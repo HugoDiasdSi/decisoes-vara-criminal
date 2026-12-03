@@ -42,7 +42,7 @@
     },
     {
       "tipo": "fixo",
-      "conteudo": "Intimações necessárias.\n\nCumpra-se.\n\nCertificado o trânsito em julgado, proceda-se à baixa na distribuição и ao arquivamento."
+      "conteudo": "Intimações necessárias.\n\nCumpra-se.\n\nCertificado o trânsito em julgado, proceda-se à baixa na distribuição e ao arquivamento."
     },
     {
       "tipo": "adaptavel",

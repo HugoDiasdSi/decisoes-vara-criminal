@@ -20,7 +20,7 @@
   "estrutura_decisao": [
     {
       "tipo": "fixo",
-      "conteudo": "Entendo que não é caso de absolvição sumária, já que a defesa не apresentou nenhum argumento que, por si só, afastasse a tipicidade, a antijuridicidade ou a culpabilidade.\n\nO fato descrito na denúncia, pelo menos em tese, constitui crime e não se enxerga, até o presente momento, nenhuma causa extintiva da punibilidade (art. 397 do CPP)."
+      "conteudo": "Entendo que não é caso de absolvição sumária, já que a defesa não apresentou nenhum argumento que, por si só, afastasse a tipicidade, a antijuridicidade ou a culpabilidade.\n\nO fato descrito na denúncia, pelo menos em tese, constitui crime e não se enxerga, até o presente momento, nenhuma causa extintiva da punibilidade (art. 397 do CPP)."
     },
     {
       "tipo": "fixo",
