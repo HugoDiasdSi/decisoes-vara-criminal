@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "SENTENCA_EXTINCAO_PUNIBILIDADE_PRESCRICAO_EXECUTÓRIA.md",
+  "filename": "SENTENCA_EXTINCAO_PUNIBILIDADE_PRESCRICAO_PRETENSAO_PUNITIVA.md",
   "tags": [
     "sentença",
     "extinção de punibilidade",
@@ -17,11 +17,22 @@
     {
       "tipo": "adaptavel",
       "identificador": "relatorio",
-      "conteudo_base": "Trata-se de Ação Penal, em que o Ministério Público imputa ao acusado {NOME_ACUSADO} a prática do delito previsto no art. 329, do Código de Penal Brasileiro.\n\nA denúncia foi recebida em {DATA_RECEBIMENTO} (ID {ID_RECEBIMENTO}).\n\nEis um relato, no essencial, do processo."
+      "conteudo_base": "Trata-se de Ação Penal, em que o Ministério Público imputa ao acusado {NOME_ACUSADO} a prática do delito previsto no {ARTIGO_CRIME}.\n\nA denúncia foi recebida em {DATA_RECEBIMENTO} (ID {ID_RECEBIMENTO}).\n\nEis um relato, no essencial, do processo."
     },
     {
       "tipo": "fixo",
-      "conteudo": "Com a ocorrência do fato delituoso, nasce para o Estado o direito/dever de punir. Esse direito, que se denomina pretensão punitiva, não pode se eternizar no tempo. Por isso, escoado o prazo que a própria lei estabelece, observadas suas causas modificadoras, prescreve o direito estatal à punição do infrator.\n\nO art. 329, do CPB, assim dispõe:\n\n> Art. 329 - Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio:\n> Pena - detenção, de dois meses a dois anos.\n\nO art. 107 do CPB traz causas de extinção de punibilidade. Dentre tais causas, se encontra a prescrição:\n\n> Art. 107 - Extingue-se a punibilidade:\n> (...)\n> IV - pela prescrição, decadência ou perempção;\n\nO art. 109 do mesmo diploma legal traz os prazos prescricionais:\n\n> Art. 109. A prescrição, antes de transitar em julgado a sentença final, (...) regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se:\n> (...)\n> V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;\n\nNão houve outra causa interruptiva ou suspensiva da prescrição, fora o recebimento da denúncia. Concluo que, mostra-se presente nestes autos uma das causas de extinção da punibilidade, a prescrição da pretensão punitiva do Estado, matéria sempre de ordem pública em Direito Penal.\n\n> Art. 61 do Código de Processo Penal - Em qualquer fase do processo, o juiz, se reconhecer extinta a punibilidade, deverá declará-lo de ofício."
+      "identificador": "fundamentacao_pretensao_punitiva",
+      "conteudo": "Com a ocorrência do fato delituoso, nasce para o Estado o direito/dever de punir. Esse direito, que se denomina pretensão punitiva, não pode se eternizar no tempo. Por isso, escoado o prazo que a própria lei estabelece, observadas suas causas modificadoras, prescreve o direito estatal à punição do infrator."
+    },
+    {
+      "tipo": "adaptavel",
+      "identificador": "fundamentacao_tipo_penal_e_prazo",
+      "conteudo_base": "O {ARTIGO_CRIME} assim dispõe:\n\n> {TRANSCRICAO_DO_TIPO_PENAL_E_DA_PENA}\n\nO art. 107 do CPB traz causas de extinção de punibilidade. Dentre tais causas, se encontra a prescrição:\n\n> Art. 107 - Extingue-se a punibilidade:\n> (...)\n> IV - pela prescrição, decadência ou perempção;\n\nO art. 109 do mesmo diploma legal traz os prazos prescricionais:\n\n> Art. 109. A prescrição, antes de transitar em julgado a sentença final, (...) regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se:\n> (...)\n> {INCISO_DO_ART_109_APLICAVEL_TRANSCRITO}\n\nNão houve outra causa interruptiva ou suspensiva da prescrição, fora o recebimento da denúncia. Concluo que, mostra-se presente nestes autos uma das causas de extinção da punibilidade, a prescrição da pretensão punitiva do Estado, matéria sempre de ordem pública em Direito Penal."
+    },
+    {
+      "tipo": "fixo",
+      "identificador": "fundamentacao_art_61_cpp",
+      "conteudo": "> Art. 61 do Código de Processo Penal - Em qualquer fase do processo, o juiz, se reconhecer extinta a punibilidade, deverá declará-lo de ofício."
     },
     {
       "tipo": "adaptavel",
