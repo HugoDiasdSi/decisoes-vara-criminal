@@ -525,17 +525,6 @@
     "descricao": "Modelo geral de decisão para recebimento da denúncia com blocos condicionais para casos de pedido de prisão, tráfico de drogas, vítima menor e réu já preso."
   },
   {
-    "filename": "RECEBIMENTO_APELACAO_ART_600_CPP.md",
-    "tags": [
-      "recebimento de apelação",
-      "art. 600 cpp",
-      "razões em segunda instância",
-      "carta de guia provisória",
-      "decisão"
-    ],
-    "descricao": "Modelo de decisão para recebimento de recurso de apelação quando a defesa opta por apresentar as razões diretamente no Tribunal, conforme art. 600, § 4º, do CPP."
-  },
-  {
     "filename": "REJEICAO_DENUNCIA_BUSCA_PESSOAL_ILICITA.md",
     "tags": [
       "rejeição de denúncia",
@@ -947,5 +936,32 @@
       "decisão"
     ],
     "descricao": "Modelo de decisão que toma ciência da promoção de arquivamento do inquérito policial pelo MP, nos termos do art. 28 do CPP com a redação da Lei n. 13.964/2019 (ADI 6.305), e determina o arquivamento dos autos."
+  },
+  {
+    "filename": "DECISAO_INDEFERIMENTO_TRANSFERENCIA_PRESIDIO_RECAMBIAMENTO_PRESO_PROVISORIO.md",
+    "tags": [
+      "indeferimento",
+      "recambiamento",
+      "transferência de presídio",
+      "preso provisório",
+      "art. 86 LEP",
+      "videoconferência",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que indefere pedido de recambiamento de preso provisório custodiado em outro Estado para unidade prisional de Pernambuco, por competir ao juízo do local do estabelecimento, por o art. 86 da LEP se referir ao condenado e por a instrução seguir por videoconferência."
+  },
+  {
+    "filename": "RECEBIMENTO_APELACAO_ART_600_CPP.md",
+    "tags": [
+      "recebimento de apelação",
+      "art. 600 cpp",
+      "razões em segunda instância",
+      "carta de guia provisória",
+      "decisão",
+      "justiça gratuita",
+      "custas recursais",
+      "art. 99 cpc"
+    ],
+    "descricao": "Modelo de decisão para recebimento de recurso de apelação quando a defesa opta por apresentar as razões diretamente no Tribunal, conforme art. 600, § 4º, do CPP. Inclui bloco opcional que defere a gratuidade da justiça ao apelante (art. 99, § 3º, do CPC) e dispensa o preparo recursal."
   }
 ]
