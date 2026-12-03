@@ -760,18 +760,6 @@
     "descricao": "Modelo de decisão para suscitar conflito negativo de competência entre Juízo Criminal Comum e Vara de Violência Doméstica, com base na conexão probatória e instrumental entre os delitos, mesmo que uma das vítimas não seja mulher no contexto da Lei Maria da Penha."
   },
   {
-    "filename": "arquivamento_IP_-_decisao_generica_-_modelo_padrao.md",
-    "tags": [
-      "arquivamento",
-      "inquérito policial",
-      "TCO",
-      "promoção ministerial",
-      "decisão",
-      "art. 28 cpp"
-    ],
-    "descricao": "Modelo de decisão que acolhe a promoção do Ministério Público e determina o arquivamento de Inquérito Policial ou Termo Circunstanciado de Ocorrência, adotando os fundamentos ministeriais como razão de decidir."
-  },
-  {
     "filename": "decisao_-_indeferimento_de_liberdade_provisoria_-_nao_demonstrada_imprescindibilidade_da_presenca_do_pai_com_os_filhos_-_reincidente_especifico_e_quantidade_de_droga.md",
     "tags": [
       "revogação de prisão",
@@ -947,5 +935,17 @@
       "TJPE"
     ],
     "descricao": "Modelo de decisão que indefere, por ora, pedido de prisão preventiva fundado em violações do monitoramento eletrônico (como fim de bateria noticiado pelo CEMER), em crime patrimonial sem violência ou grave ameaça, de pequeno valor e com bem restituído, quando a liberdade foi concedida na custódia a pedido do próprio MP e não há fato delitivo superveniente à soltura. Posicionamento do juízo: proporcionalidade e contraditório prévio da Defesa (art. 282, § 3º, do CPP) e informações técnicas completas sobre o equipamento antes de decretar a prisão."
+  },
+  {
+    "filename": "arquivamento_IP_-_decisao_generica_-_modelo_padrao.md",
+    "tags": [
+      "arquivamento",
+      "inquérito policial",
+      "art. 28 CPP",
+      "ADI 6.305",
+      "ciência da promoção",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que toma ciência da promoção de arquivamento do inquérito policial pelo MP, nos termos do art. 28 do CPP com a redação da Lei n. 13.964/2019 (ADI 6.305), e determina o arquivamento dos autos."
   }
 ]

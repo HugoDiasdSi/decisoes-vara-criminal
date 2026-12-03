@@ -2,39 +2,27 @@
 
 ```json
 {
-  "filename": "ARQUIVAMENTO_IP_TCO_ACOLHENDO_MP.md",
+  "filename": "arquivamento_IP_-_decisao_generica_-_modelo_padrao.md",
   "tags": [
     "arquivamento",
     "inquérito policial",
-    "TCO",
-    "promoção ministerial",
-    "decisão",
-    "art. 28 cpp"
+    "art. 28 CPP",
+    "ADI 6.305",
+    "ciência da promoção",
+    "decisão"
   ],
-  "descricao": "Modelo de decisão que acolhe a promoção do Ministério Público e determina o arquivamento de Inquérito Policial ou Termo Circunstanciado de Ocorrência, adotando os fundamentos ministeriais como razão de decidir.",
-  "titulo": "ARQUIVAMENTO DE INQUÉRITO POLICIAL / TCO",
-  "instrucao_llm": "Gerar decisão judicial com base nos blocos a seguir. Blocos 'fixo' devem ser reproduzidos literalmente. Blocos 'adaptavel' devem ser usados como base, e o conteúdo adaptado ao caso concreto.",
+  "descricao": "Modelo de decisão que toma ciência da promoção de arquivamento do inquérito policial pelo MP, nos termos do art. 28 do CPP com a redação da Lei n. 13.964/2019 (ADI 6.305), e determina o arquivamento dos autos.",
+  "titulo": "DECISÃO - CIÊNCIA DA PROMOÇÃO DE ARQUIVAMENTO (ART. 28 CPP)",
+  "instrucao_llm": "Gerar decisão judicial com base nos blocos a seguir. Blocos 'fixo' devem ser reproduzidos literalmente. Blocos 'adaptavel' devem ser usados como base, e o conteúdo adaptado ao caso concreto. Blocos 'condicional' só devem ser incluídos se a condição descrita no 'identificador' ou 'descricao' for aplicável, e seu conteúdo deve ser adaptado.",
   "estrutura_decisao": [
     {
       "tipo": "adaptavel",
-      "identificador": "relatorio_pedido_mp",
-      "conteudo_base": "O ilustre representante do Ministério Público requereu o arquivamento dos autos do inquérito policial/TCO epigrafado (ID {ID_PROMOCAO_MP})."
+      "identificador": "relatorio",
+      "conteudo_base": "Trata-se de inquérito policial instaurado para apurar a suposta prática de delito atribuído ao investigado.\n\nConcluídas as diligências investigatórias, manifestou-se o Ministério Público pelo arquivamento do feito pelos motivos ali elencados (ID {ID_PROMOCAO_ARQUIVAMENTO}).\n\nÉ o relato do necessário. Decido."
     },
     {
       "tipo": "fixo",
-      "identificador": "fundamentacao_per_relationem",
-      "conteudo": "Assiste razão ao Ministério Público.\n\nÉ necessário distinguir o motivo que fundamenta a decisão acolhedora do pedido de arquivamento, vez que, a depender das razões, a decisão ensejará, ou não, a formação de coisa julgada material, inviabilizando a reabertura das investigações na forma do art. 18 do CPP.\n\nNeste particular, para evitar repetições, tomo como base e razão de decidir a embasada promoção de arquivamento acostada aos autos, tornando-a parte integrante desta decisão."
-    },
-    {
-      "tipo": "fixo",
-      "identificador": "dispositivo_arquivamento",
-      "conteudo": "Posto isso e atento ao que preceitua os arts. 18 e 28 do CPP, **determino o ARQUIVAMENTO** dos autos deste procedimento informativo."
-    },
-    {
-      "tipo": "condicional",
-      "identificador": "destruicao_droga",
-      "descricao": "Usar este bloco se houver droga apreendida nos autos.",
-      "conteudo_base": "Destrua-se a droga apreendida, caso pertinente."
+      "conteudo": "A Lei n. 13.964/2019 conferiu nova redação ao art. 28 do Código de Processo Penal e reconfigurou substancialmente o instituto do arquivamento do inquérito policial. A partir da vigência da norma, cuja eficácia restou plenamente reconhecida pelo Supremo Tribunal Federal no julgamento da ADI 6.305, o arquivamento passou a ostentar natureza de ato administrativo privativo do Ministério Público, sujeito a controle interno pela instância revisora do próprio órgão acusatório, e não mais a homologação judicial.\n\nNesse cenário normativo, ao Poder Judiciário compete apenas tomar ciência da promoção ministerial, sem juízo de mérito, salvo nas hipóteses em que a lei expressamente reserva ao magistrado uma atuação fiscalizatória residual ou quando o arquivamento se funda em causa que projete efeitos de coisa julgada material, como a atipicidade da conduta ou a extinção da punibilidade.\n\nDiante do exposto, considerando o atual desenho normativo do art. 28 do Código de Processo Penal, tomo ciência da promoção de arquivamento formulada pelo Ministério Público.\n\nFriso que, nos termos do art. 28, cabeça, do Código de Processo Penal, incumbe ao próprio órgão ministerial a comunicação às partes interessadas."
     },
     {
       "tipo": "condicional",
@@ -44,13 +32,12 @@
     },
     {
       "tipo": "fixo",
-      "identificador": "determinacoes_finais",
-      "conteudo": "Diligências e intimações necessárias.\n\nApós as anotações de estilo, arquivem-se com baixa na distribuição.\n\nCumpra-se."
+      "conteudo": "Determino o arquivamento dos autos, com as anotações e baixas de praxe no sistema, sem prejuízo da reabertura nas hipóteses legalmente admitidas."
     },
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
     }
   ]
 }
