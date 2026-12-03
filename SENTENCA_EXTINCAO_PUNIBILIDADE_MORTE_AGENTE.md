@@ -45,7 +45,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

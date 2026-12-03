@@ -21,7 +21,7 @@
     },
     {
       "tipo": "fixo",
-      "conteudo": "Inicialmente, cumpre ressaltar que nosso sistema legal concede ao Ministério Público a prerrogativa de requisitar diligências investigatórias em qualquer fase do processo (artigo 129, VIII, da Constituição da República), bem como requisitar documentos, diretamente, de quaisquer autoridades ou funcionários que devam ou possam fornecê-los (CPP, art. 47).\n\nEventuais requisições de instauração/acompanhamento de inquéritos policiais devem ser feitas diretamente pelo MP à autoridade policial, incumbindo, ainda, ao órgão ministerial controlar os prazos para a confecção de tal.\n\nAssim, sem maiores delongas, indefiro o pedido formulado pela nobre representante do Ministério Público, e determino que o MP seja intimado para providenciar as diligências que foram requeridas."
+      "conteudo": "Inicialmente, cumpre ressaltar que nosso sistema legal concede ao Ministério Público a prerrogativa de requisitar diligências investigatórias em qualquer fase do processo (art. 129, VIII, da Constituição da República), bem como requisitar documentos, diretamente, de quaisquer autoridades ou funcionários que devam ou possam fornecê-los (CPP, art. 47).\n\nEventuais requisições de instauração/acompanhamento de inquéritos policiais devem ser feitas diretamente pelo MP à autoridade policial, incumbindo, ainda, ao órgão ministerial controlar os prazos para a confecção de tal.\n\nAssim, sem maiores delongas, indefiro o pedido formulado pela nobre representante do Ministério Público, e determino que o MP seja intimado para providenciar as diligências que foram requeridas."
     },
     {
       "tipo": "fixo",
@@ -29,7 +29,7 @@
     },
     {
       "tipo": "fixo",
-      "conteudo": "Diante do exposto, **extingo o feito sem resolução do mérito**, o que faço com arrimo no artigo 485, VI, e art. 17, ambos do CPC."
+      "conteudo": "Diante do exposto, **extingo o feito sem resolução do mérito**, o que faço com arrimo nos arts. 485, VI, e 17, ambos do CPC."
     },
     {
       "tipo": "fixo",
@@ -38,7 +38,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

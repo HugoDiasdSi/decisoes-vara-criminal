@@ -50,7 +50,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "Demais expedientes necessários.\n\nApós, arquive-se.\n\nCumpra-se.\n\n{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "Demais expedientes necessários.\n\nApós, arquive-se.\n\nCumpra-se.\n\n{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

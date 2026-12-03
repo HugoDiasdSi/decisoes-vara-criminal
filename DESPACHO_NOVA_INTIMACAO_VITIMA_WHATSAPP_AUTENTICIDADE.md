@@ -39,7 +39,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "Cumpra-se.\n\n{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "Cumpra-se.\n\n{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ],
   "exemplo_saida": "**DESPACHO**\n\nDa leitura do documento de ID 256069529 não se pode confirmar que foi a vítima que apresentou manifestação de renúncia à representação.\n\nNão houve comprovação da autenticidade do destinatário com envio de foto de documento ou do próprio intimado, conforme se faz necessário para válida citação via WhatsApp, nos termos da instrução normativa conjunta nº 04/2023 da Presidência/CGJ do TJPE.\n\nAssim, determino que se proceda nova intimação da vítima para se pronunciar se deseja o prosseguimento do feito, tomando as cautelas necessárias para a via aplicativo de mensagem instantânea.\n\nCumpra-se.\n\nCamaragibe/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"

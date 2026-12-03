@@ -49,7 +49,7 @@
     },
     {
       "tipo": "fixo",
-      "conteudo": "Posto isso, com fundamento no art. 395, II, do Código de Processo Penal, por estar inexoravelmente constatada a ocorrência da prescrição ante tempus (antes do tempo), pela inexistência superveniente do interesse de agir, condição fundamental para o exercício da persecutio criminis (persecução criminal), **decreto a extinção da ação penal sem julgamento do mérito**."
+      "conteudo": "Posto isso, com fundamento no art. 395, II, do Código de Processo Penal, por estar inexoravelmente constatada a ocorrência da prescrição antes do tempo, pela inexistência superveniente do interesse de agir, condição fundamental para o exercício da persecução criminal, **decreto a extinção da ação penal sem julgamento do mérito**."
     },
     {
       "tipo": "adaptavel",
@@ -59,7 +59,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

@@ -35,9 +35,9 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho",
-      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica."
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ],
-  "exemplo_saida": "**DECISÃO**\n\nPara fins de saneamento, lanço a decisão correta de suspensão, tendo em vista a homologação de acordo de não persecução penal nestes autos.\n\nÀ DCRIM e Secretaria para que atentem que, em casos de ANPP homologado, sempre devem fazer nova conclusão para lançamento de movimento de suspensão após qualquer movimentação nos autos, até o cumprimento integral das condições acordadas.\n\nRetornem os autos à pasta pertinente.\n\nCamaragibe/PE, data da assinatura eletrônica."
+  "exemplo_saida": "**DECISÃO**\n\nPara fins de saneamento, lanço a decisão correta de suspensão, tendo em vista a homologação de acordo de não persecução penal nestes autos.\n\nÀ DCRIM e Secretaria para que atentem que, em casos de ANPP homologado, sempre devem fazer nova conclusão para lançamento de movimento de suspensão após qualquer movimentação nos autos, até o cumprimento integral das condições acordadas.\n\nRetornem os autos à pasta pertinente.\n\nCamaragibe/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
 }
 ```

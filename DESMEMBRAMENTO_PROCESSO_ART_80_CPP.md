@@ -37,7 +37,7 @@ o.
     },
     {
       "tipo": "fixo",
-      "conteudo": "Nessa perspectiva é que se vislumbra a inarredável aplicação do disposto no art. 80 do Código de Processo Penal, com o desmembramento do presente feito:\n\n> **Art. 80 -** Será facultativa a separação dos processos quando as infrações tiverem sido praticadas em circunstâncias de tempo ou de lugar diferentes, ou, quando pelo excessivo número de acusados e **para não Ihes prolongar a prisão provisória, ou por outro motivo relevante, o juiz reputar conveniente a separação**.\n\nLogo, percebe-se que há subsunção perfeita da realidade fática processual e material com as disposições contidas no artigo supracitado, fato que viabiliza a realização do desmembramento do feito, sobretudo como forma de garantir a feitura da instrução processual e posterior julgamento, sem que se violem direitos e garantias subjetivas dos réus."
+      "conteudo": "Nessa perspectiva é que se vislumbra a inarredável aplicação do disposto no art. 80 do Código de Processo Penal, com o desmembramento do presente feito:\n\n> **Art. 80 -** Será facultativa a separação dos processos quando as infrações tiverem sido praticadas em circunstâncias de tempo ou de lugar diferentes, ou, quando pelo excessivo número de acusados e **para não Ihes prolongar a prisão provisória, ou por outro motivo relevante, o juiz reputar conveniente a separação**.\n\nLogo, percebe-se que há subsunção perfeita da realidade fática processual e material com as disposições contidas no dispositivo supracitado, fato que viabiliza a realização do desmembramento do feito, sobretudo como forma de garantir a feitura da instrução processual e posterior julgamento, sem que se violem direitos e garantias subjetivas dos réus."
     },
     {
       "tipo": "fixo",
@@ -64,7 +64,7 @@ o.
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

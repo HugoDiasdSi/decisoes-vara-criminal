@@ -27,13 +27,13 @@
     {
       "tipo": "adaptavel",
       "identificador": "dispositivo_extincao_punibilidade",
-      "conteudo_base": "Diante do exposto, **HOMOLOGO A RENÚNCIA e DECLARO EXTINTA A PUNIBILIDADE de {NOME_AUTOR_DO_FATO}**, qualificado(a) nos autos, quanto à infração capitulada nos autos, com fundamento nos artigos 102, 104, parágrafo único, e 107, V, todos do Código Penal, e artigos 25 e 61 do Código de Processo Penal."
+      "conteudo_base": "Diante do exposto, **HOMOLOGO A RENÚNCIA e DECLARO EXTINTA A PUNIBILIDADE de {NOME_AUTOR_DO_FATO}**, qualificado(a) nos autos, quanto à infração capitulada nos autos, com fundamento nos arts. 102, 104, parágrafo único, e 107, V, todos do Código Penal, e nos arts. 25 e 61 do Código de Processo Penal."
     },
     {
       "tipo": "condicional",
       "identificador": "destinacao_valores_pecuniarios",
       "descricao": "Usar este bloco se, como parte da composição civil, foi acordado o pagamento de valor a ser destinado a fundos públicos.",
-      "conteudo_base": "Em sendo pertinente, transfiram-se os valores depositados para a Conta Estadual de Destinação de Prestações Pecuniárias, instituída pelo Provimento Conjunto nº 02, de 14 de novembro de 2024 com dados bancários a seguir - Banco do Brasil S/A, Agência: 3234, Conta-Corrente Judicial: 3000116084860, Favorecido: Tribunal de Justiça de Pernambuco – UG Penas Pecuniárias, CNPJ: 11.431.327/0001-34."
+      "conteudo_base": "Em sendo pertinente, transfiram-se os valores depositados para a Conta Estadual de Destinação de Prestações Pecuniárias, instituída pelo Provimento Conjunto n. 2, de 14/11/2024 com dados bancários a seguir - Banco do Brasil S/A, Agência: 3234, Conta-Corrente Judicial: 3000116084860, Favorecido: Tribunal de Justiça de Pernambuco – UG Penas Pecuniárias, CNPJ: 11.431.327/0001-34."
     },
     {
       "tipo": "condicional",
@@ -48,7 +48,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

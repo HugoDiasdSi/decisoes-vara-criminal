@@ -41,7 +41,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "Cumpra-se.\n\n{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "Cumpra-se.\n\n{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ],
   "exemplo_saida": "**DESPACHO**\n\nO mandado de intimação pessoal de **Matheus de Lima Ramos** não foi cumprido, conforme certidão negativa do oficial de justiça (ID 247587462).\n\n**Vista ao Ministério Público** para que empreenda as diligências necessárias à obtenção do endereço atualizado do réu, com consulta aos sistemas pertinentes, e se manifeste sobre a suspensão condicional do processo.\n\nCumpra-se.\n\nCamaragibe/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"

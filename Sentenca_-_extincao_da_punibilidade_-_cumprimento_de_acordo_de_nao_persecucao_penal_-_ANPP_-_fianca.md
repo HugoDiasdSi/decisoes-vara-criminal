@@ -33,12 +33,12 @@ Com base na sentença fornecida, realizei a catalogação, identificando as part
       "tipo": "condicional",
       "identificador": "destinacao_fianca_anpp",
       "descricao": "Usar este bloco se houver valor de fiança a ser destinado conforme o ANPP.",
-      "conteudo_base": "Quanto aos valores porventura pagos pelo(a) autuado(a) a título de fiança, se estes tiverem sido objeto do ANPP celebrado nos autos, oficie-se à autoridade policial, caso ainda não tenha sido providenciado, para que remeta a este Juízo o comprovante de depósito correspondente, no prazo de 15 (quinze) dias.\n\nEm sendo pertinente, transfiram-se os valores depositados para a Conta Estadual de Destinação de Prestações Pecuniárias, instituída pelo Provimento Conjunto nº 02, de 14 de novembro de 2024 com dados bancários a seguir - Banco do Brasil S/A, Agência: 3234, Conta-Corrente Judicial: 3000116084860, Favorecido: Tribunal de Justiça de Pernambuco – UG Penas Pecuniárias, CNPJ: 11.431.327/0001-34."
+      "conteudo_base": "Quanto aos valores porventura pagos pelo(a) autuado(a) a título de fiança, se estes tiverem sido objeto do ANPP celebrado nos autos, oficie-se à autoridade policial, caso ainda não tenha sido providenciado, para que remeta a este Juízo o comprovante de depósito correspondente, no prazo de 15 (quinze) dias.\n\nEm sendo pertinente, transfiram-se os valores depositados para a Conta Estadual de Destinação de Prestações Pecuniárias, instituída pelo Provimento Conjunto n. 2, de 14/11/2024 com dados bancários a seguir - Banco do Brasil S/A, Agência: 3234, Conta-Corrente Judicial: 3000116084860, Favorecido: Tribunal de Justiça de Pernambuco – UG Penas Pecuniárias, CNPJ: 11.431.327/0001-34."
     },
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

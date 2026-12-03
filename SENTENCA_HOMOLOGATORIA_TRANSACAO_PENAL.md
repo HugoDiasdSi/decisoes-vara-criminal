@@ -25,7 +25,7 @@
     },
     {
       "tipo": "fixo",
-      "conteudo": "Consigno, por fim, que os valores oriundos de penas de prestação pecuniária e medidas despenalizadoras deverão ser recolhidos na Conta Estadual de Destinação de Prestações Pecuniárias, instituída pelo Provimento Conjunto nº 02, de 14 de novembro de 2024 com dados bancários a seguir - Banco do Brasil S/A, Agência: 3234, Conta-Corrente Judicial: 3000116084860, Favorecido: Tribunal de Justiça de Pernambuco – UG Penas Pecuniárias, CNPJ: 11.431.327/0001-34."
+      "conteudo": "Consigno, por fim, que os valores oriundos de penas de prestação pecuniária e medidas despenalizadoras deverão ser recolhidos na Conta Estadual de Destinação de Prestações Pecuniárias, instituída pelo Provimento Conjunto n. 2, de 14/11/2024 com dados bancários a seguir - Banco do Brasil S/A, Agência: 3234, Conta-Corrente Judicial: 3000116084860, Favorecido: Tribunal de Justiça de Pernambuco – UG Penas Pecuniárias, CNPJ: 11.431.327/0001-34."
     },
     {
       "tipo": "fixo",
@@ -34,7 +34,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "Cumpra-se.\n\n{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "Cumpra-se.\n\n{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }

@@ -22,7 +22,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fundamentacao_conexao_caso_concreto",
-      "conteudo_base": "Compulsando os autos, verifica-se que a presente ação penal guarda relação direta com os fatos apurados no bojo do processo nº {NUMERO_PROCESSO_ORIGEM}, que tramita perante a Vara de Violência Doméstica e Familiar Contra Mulher desta Comarca.\n\nExplico.\n\nNaquele feito, foram requeridas e deferidas medidas protetivas de urgência em favor de {NOME_ACUSADO} em desfavor de {NOME_VITIMA_ORIGEM}, com base em suposta prática do delito de perseguição (art. 147-A do CPB), no contexto da Lei nº 11.340/2006.\n\nNarra-se, em síntese, na denúncia que a Ré, {NOME_ACUSADO}, teria dado causa à instauração de investigação criminal, bem como na concessão de medidas protetivas, imputando falsamente crime a {NOME_VITIMA_ORIGEM}, de quem sabia ser inocente."
+      "conteudo_base": "Compulsando os autos, verifica-se que a presente ação penal guarda relação direta com os fatos apurados no bojo do processo nº {NUMERO_PROCESSO_ORIGEM}, que tramita perante a Vara de Violência Doméstica e Familiar Contra Mulher desta Comarca.\n\nExplico.\n\nNaquele feito, foram requeridas e deferidas medidas protetivas de urgência em favor de {NOME_ACUSADO} em desfavor de {NOME_VITIMA_ORIGEM}, com base em suposta prática do delito de perseguição (art. 147-A do CPB), no contexto da Lei n. 11.340/2006.\n\nNarra-se, em síntese, na denúncia que a Ré, {NOME_ACUSADO}, teria dado causa à instauração de investigação criminal, bem como na concessão de medidas protetivas, imputando falsamente crime a {NOME_VITIMA_ORIGEM}, de quem sabia ser inocente."
     },
     {
       "tipo": "fixo",
@@ -35,7 +35,7 @@
     {
       "tipo": "adaptavel",
       "identificador": "fecho_assinatura",
-      "conteudo_base": "{LOCALIDADE}, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\nJuiz de Direito"
+      "conteudo_base": "{LOCALIDADE}/PE, data da assinatura eletrônica.\n\n**Lucas Tavares Coutinho**\n\nJuiz de Direito"
     }
   ]
 }
