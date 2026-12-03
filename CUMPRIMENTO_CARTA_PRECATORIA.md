@@ -21,8 +21,14 @@
     },
     {
       "tipo": "fixo",
-      "conteudo": "Processe-se com isenção de custas.\n\nCumpra-se conforme requerido.\n\nEm caso de cumprimento positivo, devolva-se com as nossas homenagens.\n\nSe o cumprimento negativo se der em razão da mudança de endereço, deve a Secretaria proceder da seguinte forma: a) sendo conhecido novo endereço, renove-se o ato, caso seja nesta Comarca, ou remeta-se ao Juízo competente para execução do ato (caráter itinerante), devendo ser informado ao Juízo deprecante; b) sendo desconhecido outro endereço, devolva-se com as nossas homenagens.\n\nEm caso de cumprimento negativo por outro motivo, voltem-me conclusos, informando ao Juízo deprecante o motivo do não cumprimento.\n\nCaso o ato deprecado seja a realização de audiência, designe-se a data, com urgência, informando ao Juízo deprecante para que este promova as devidas intimações.",
+      "conteudo": "Processe-se com isenção de custas.\n\nCumpra-se conforme requerido.\n\nEm caso de cumprimento positivo, devolva-se com as nossas homenagens.\n\nSe o cumprimento negativo se der em razão da mudança de endereço, deve a Secretaria proceder da seguinte forma: a) sendo conhecido novo endereço, renove-se o ato, caso seja nesta Comarca, ou remeta-se ao Juízo competente para execução do ato (caráter itinerante), devendo ser informado ao Juízo deprecante; b) sendo desconhecido outro endereço, devolva-se com as nossas homenagens.\n\nEm caso de cumprimento negativo por outro motivo, voltem-me conclusos, informando ao Juízo deprecante o motivo do não cumprimento.",
       "descricao": "Aplicar quando este juízo for competente para a matéria do processo de origem; não incluir se aplicado o bloco declinio_competencia_materia."
+    },
+    {
+      "tipo": "condicional",
+      "identificador": "designacao_audiencia_deprecada",
+      "descricao": "Incluir, após o bloco de cumprimento, quando o ato deprecado for a realização de audiência (oitiva de testemunha ou vítima, interrogatório etc.). Não incluir se aplicado o bloco declinio_competencia_materia.",
+      "conteudo_base": "Designo o dia __/__/____, às __h__, para a realização da audiência deprecada, informando-se ao Juízo deprecante para que promova as devidas intimações."
     },
     {
       "tipo": "adaptavel",

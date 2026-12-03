@@ -21,7 +21,7 @@
     },
     {
       "tipo": "fixo",
-      "conteudo": "Considerando que um dos objetivos da lei 13.431/2017 é evitar a revitimização de crianças e adolescentes vítimas ou testemunhas de violência física, psicológica sexual ou institucional e que o caso concreto se enquadra na hipótese de produção antecipada de prova, defiro o pleito ministerial, com base nos arts. 11, § 1º, II e 21, VI, da referida Lei.\n\nDesigne-se audiência para ouvida da vítima na sala do Depoimento Acolhedor, nos moldes estabelecidos no art. 12 da Lei 13.431/2017."
+      "conteudo": "Considerando que um dos objetivos da lei 13.431/2017 é evitar a revitimização de crianças e adolescentes vítimas ou testemunhas de violência física, psicológica sexual ou institucional e que o caso concreto se enquadra na hipótese de produção antecipada de prova, defiro o pleito ministerial, com base nos arts. 11, § 1º, II e 21, VI, da referida Lei.\n\nDesigno o dia __/__/____, às __h__, para a ouvida da vítima na sala do Depoimento Acolhedor, nos moldes estabelecidos no art. 12 da Lei 13.431/2017."
     },
     {
       "tipo": "fixo",

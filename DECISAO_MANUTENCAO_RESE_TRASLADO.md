@@ -36,7 +36,7 @@ Corrigi a sintaxe para o formato JSON padrão, conforme solicitado.
       "tipo": "condicional",
       "identificador": "designacao_continuacao_audiencia",
       "descricao": "Usar este bloco se houver necessidade de designar continuação de audiência de instrução.",
-      "conteudo_base": "À secretaria para que designe data e horário para a continuação da audiência de instrução, com a oitiva da vítima por meio de depoimento acolhedor, e o interrogatório do réu, caso ainda não providenciado."
+      "conteudo_base": "Designo o dia __/__/____, às __h__, para a continuação da audiência de instrução, com a oitiva da vítima por meio de depoimento acolhedor e o interrogatório do réu, caso ainda não realizados."
     },
     {
       "tipo": "fixo",
