@@ -122,7 +122,7 @@
       "TCO",
       "transação penal"
     ],
-    "descricao": "Modelo de despacho para designar audiência preliminar em Termo Circunstanciado de Ocorrência (TCO), no rito dos Juizados Especiais Criminais, com as devidas determinações e intimações."
+    "descricao": "Modelo de despacho inicial em Termo Circunstanciado de Ocorrência (TCO), no rito dos Juizados Especiais Criminais. Tem dois blocos condicionais, dos quais se usa exatamente um: 'determinacoes_sem_proposta_mp' quando os autos do TCO chegam sem proposta de transação penal do Ministério Público (só vista ao MP e conclusos, sem designação de audiência, sem intimações e sem bloco do QR Code); 'determinacoes_e_intimacoes' quando já houver proposta do MP nos autos (audiência designada neste ato, data em branco, e bloco do QR Code após a assinatura no .html)."
   },
   {
     "filename": "DECLINIO_COMPETENCIA_CONEXAO_PREVENCAO.md",
@@ -168,14 +168,20 @@
       "incompetência",
       "decisão"
     ],
-    "descricao": "Modelo de decisão que declina da competência de um flagrante para a vara do júri (1ª Vara Criminal), por se tratar de crime doloso contra a vida."
+    "descricao": "Modelo de decisão que declina da competência de um flagrante para a vara do júri (1ª Vara Criminal), por se tratar de crime doloso contra a vida. Versão para comunicação de prisão em flagrante; quando o declínio se der em inquérito ou em outra fase, usar DECLINIO_COMPETENCIA_TRIBUNAL_JURI_QUALQUER_FASE. Em qualquer hipótese, crime doloso contra a vida declina ao júri independentemente da fase do feito."
   },
   {
     "filename": "DEFERIMENTO_QUEBRA_SIGILO_BANCARIO_SIMBA.md",
     "tags": [
-      "geral"
+      "quebra de sigilo bancário",
+      "afastamento de sigilo",
+      "investigação criminal",
+      "SIMBA",
+      "LAB-LD",
+      "medida cautelar",
+      "decisão"
     ],
-    "descricao": "Modelo/decisão: DEFERIMENTO_QUEBRA_SIGILO_BANCARIO_SIMBA"
+    "descricao": "Modelo de decisão que defere a quebra de sigilo bancário e fiscal de investigados, com determinações detalhadas ao Banco Central e instituições financeiras para envio de dados via sistema SIMBA ao Laboratório de Tecnologia Contra Lavagem de Dinheiro (LAB-LD)."
   },
   {
     "filename": "DESMEMBRAMENTO_PROCESSO_ART_80_CPP.md",
@@ -532,12 +538,22 @@
       "rejeição",
       "calúnia",
       "difamação",
+      "injúria",
       "denunciação caluniosa",
+      "ameaça",
+      "invasão de dispositivo informático",
       "art. 395 cpp",
+      "art. 44 cpp",
+      "art. 45 cpp",
       "animus narrandi",
-      "ilegitimidade ativa"
+      "ilegitimidade ativa",
+      "ação penal privada subsidiária da pública",
+      "vício de mandato",
+      "decadência",
+      "extinção da punibilidade",
+      "TJPE RSE 0000167-76.2026.8.17.2420"
     ],
-    "descricao": "Modelo de decisão que rejeita queixa-crime com base no art. 395 do CPP, por ausência de dolo específico (animus narrandi) nos crimes contra a honra e por ilegitimidade ativa dos querelantes quanto ao crime de denunciação caluniosa."
+    "descricao": "Modelo de decisão que rejeita queixa-crime com base no art. 395 do CPP, contemplando: (a) ausência de dolo específico (animus narrandi) nos crimes contra a honra; (b) ilegitimidade ativa quanto a delitos de ação penal pública condicionada cumulados na mesma queixa (ameaça, invasão de dispositivo informático, denunciação caluniosa), com afastamento da via subsidiária e do aditamento do art. 45 do CPP; (c) vício insanável do instrumento de mandato (art. 44 do CPP) e decadência superveniente, com extinção da punibilidade. Blocos condicionais permitem montar apenas as hipóteses presentes no caso concreto."
   },
   {
     "filename": "REJEICAO_DA_DENUNCIA_-_desclassificacao_art._28_da_Lei_de_Drogas_precedentes_stj_-_pequena_quantidade_e_in_dubio_pro_reo_ATIPICIDADE_DA_CONDUTA_-_STF.md",
@@ -798,9 +814,14 @@
   {
     "filename": "intimar_autuado_comprovar_cumprimento_transacao_penal.md",
     "tags": [
-      "geral"
+      "despacho",
+      "transação penal",
+      "ANPP",
+      "suspensão condicional do processo",
+      "comprovação de cumprimento",
+      "intimação"
     ],
-    "descricao": "Modelo/decisão: intimar autuado comprovar cumprimento transação penal"
+    "descricao": "Despacho de expediente que intima o autuado ou réu a comprovar o cumprimento das condições do ANPP, da transação penal ou da suspensão condicional do processo, com vista ao MP se não for encontrado ou não comprovar."
   },
   {
     "filename": "modelo_-_cobrar_a_cemando_devolucao_de_expediente.md",
@@ -951,5 +972,47 @@
       "art. 99 cpc"
     ],
     "descricao": "Modelo de decisão para recebimento de recurso de apelação quando a defesa opta por apresentar as razões diretamente no Tribunal, conforme art. 600, § 4º, do CPP. Inclui bloco opcional que defere a gratuidade da justiça ao apelante (art. 99, § 3º, do CPC) e dispensa o preparo recursal."
+  },
+  {
+    "filename": "DECLINIO_COMPETENCIA_TRIBUNAL_JURI_QUALQUER_FASE.md",
+    "tags": [
+      "declínio de competência",
+      "tribunal do júri",
+      "crime doloso contra a vida",
+      "competência absoluta",
+      "1ª Vara Criminal de Camaragibe",
+      "inquérito policial",
+      "medida cautelar pendente",
+      "prisão temporária",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que declina da competência à vara do Tribunal do Júri da comarca (em Camaragibe, a 1ª Vara Criminal) sempre que o crime imputado for doloso contra a vida, EM QUALQUER FASE — inquérito, pré-processual ou processual. A competência é absoluta e fixada em razão da matéria: a fase do feito é irrelevante. Alcança também as medidas cautelares requeridas, que por isso não são apreciadas antes do declínio. Para crime comum em fase pré-processual, o declínio é ao juízo de garantias (arts. 3º-B e 3º-C do CPP) — usar outro modelo. Decisão de praxe: texto curto, sem digressão."
+  },
+  {
+    "filename": "RECEBIMENTO_DENUNCIA_COM_RELAXAMENTO_PRISAO.md",
+    "tags": [
+      "recebimento de denúncia",
+      "relaxamento de prisão",
+      "excesso de prazo",
+      "tráfico de drogas",
+      "réu preso",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que, em um único ato, recebe a denúncia, analisa o pedido de liberdade provisória e relaxa a prisão preventiva por excesso de prazo na conclusão do inquérito, aplicando medidas cautelares."
+  },
+  {
+    "filename": "SENTENCA_NULIDADE_EDITAL_PRESCRICAO_VIRTUAL.md",
+    "tags": [
+      "nulidade citação edital",
+      "art. 366 CPP",
+      "erro cartorário",
+      "esgotamento de diligências",
+      "prescrição virtual",
+      "prescrição em perspectiva",
+      "falta de interesse de agir",
+      "extinção da punibilidade",
+      "processo zumbi"
+    ],
+    "descricao": "Modelo de sentença que reconhece a nulidade da citação por edital devido a falhas nas diligências (erro de nome/endereço ignorado), anula a suspensão do processo e decreta a extinção da punibilidade pela prescrição virtual (antecipada/em perspectiva) por falta de interesse de agir."
   }
 ]
