@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "RECEBIMENTO_DENUNCIA.json",
+  "filename": "RECEBIMENTO_DA_DENUNCIA_-_ESTRUTURADA.md",
   "tags": [
     "recebimento da denúncia",
     "decisão",

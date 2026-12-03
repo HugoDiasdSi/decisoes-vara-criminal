@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "CUMPRIMENTO_ACORDAO",
+  "filename": "CUMPRIMENTO_ACORDAO.md",
   "tags": [
     "cumprimento de acórdão",
     "carta de guia",

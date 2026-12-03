@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "INDEFERIMENTO_USO_VEICULO_E_ALIENACAO_ANTECIPADA.json",
+  "filename": "INDEFERIMENTO_USO_VEICULO_E_ALIENACAO_ANTECIPADA.md",
   "tags": [
     "alienação antecipada",
     "uso de bem apreendido",

@@ -1,7 +1,7 @@
 C
 ```json
 {
-  "filename": "SENTENCA_EXTINCAO_MEDIDA_PROTETIVA_CRIANCA_ADOLESCENTE.json",
+  "filename": "SENTENCA_EXTINCAO_MEDIDA_PROTETIVA_CRIANCA_ADOLESCENTE.md",
   "tags": [
     "sentença",
     "extinção do processo",

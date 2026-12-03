@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "DECLINIO_COMPETENCIA_TRIBUNAL_JURI.json",
+  "filename": "DECLINIO_COMPETENCIA_TRIBUNAL_JURI.md",
   "tags": [
     "declínio de competência",
     "tribunal do júri",

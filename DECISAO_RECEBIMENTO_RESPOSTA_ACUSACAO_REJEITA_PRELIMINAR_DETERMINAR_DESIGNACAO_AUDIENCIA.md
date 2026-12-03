@@ -2,7 +2,7 @@ Com base na decisão fornecida, realizei a catalogação, identificando os bloco
 
 ```json
 {
-  "filename": "DECISAO_RECEBIMENTO_RESPOSTA_ACUSACAO_REJEITA PRELIMINAR_DETERMINAR_DESIGNAÇÃO_AUDIÊNCIA.MD",
+  "filename": "DECISAO_RECEBIMENTO_RESPOSTA_ACUSACAO_REJEITA_PRELIMINAR_DETERMINAR_DESIGNACAO_AUDIENCIA.md",
   "tags": [
     "resposta à acusação",
     "absolvição sumária",

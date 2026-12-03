@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "DECLINIO_COMPETENCIA_CRIANCA_ADOLESCENTE_STJ.json",
+  "filename": "DECLINIO_COMPETENCIA_CRIANCA_ADOLESCENTE_STJ.md",
   "tags": [
     "declínio de competência",
     "estupro de vulnerável",

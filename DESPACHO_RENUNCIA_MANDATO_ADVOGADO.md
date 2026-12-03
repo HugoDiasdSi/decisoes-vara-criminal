@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "DESPACHO_RENUNCIA_MANDATO_ADVOGADO.json",
+  "filename": "DESPACHO_RENUNCIA_MANDATO_ADVOGADO.md",
   "tags": [
     "despacho",
     "renúncia de mandato",

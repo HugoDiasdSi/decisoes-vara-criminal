@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "INSTAURACAO_INCIDENTE_INSANIDADE_MENTAL.json",
+  "filename": "INSTAURACAO_INCIDENTE_INSANIDADE_MENTAL.md",
   "tags": [
     "incidente de insanidade mental",
     "exame pericial",

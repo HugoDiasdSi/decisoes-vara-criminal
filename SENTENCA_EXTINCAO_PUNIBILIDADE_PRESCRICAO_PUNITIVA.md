@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "SENTENCA_EXTINCAO_PUNIBILIDADE_PRESCRICAO_PUNITIVA.json",
+  "filename": "SENTENCA_EXTINCAO_PUNIBILIDADE_PRESCRICAO_PUNITIVA.md",
   "tags": [
     "sentença",
     "extinção de punibilidade",

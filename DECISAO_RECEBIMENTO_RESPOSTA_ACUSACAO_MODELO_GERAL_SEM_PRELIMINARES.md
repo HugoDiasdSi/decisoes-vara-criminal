@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": "DECISAO_RECEBIMENTO_RESPOSTA_ACUSACAO_MODELO_GERAL_SEM_PRELIMINARES.json",
+  "filename": "DECISAO_RECEBIMENTO_RESPOSTA_ACUSACAO_MODELO_GERAL_SEM_PRELIMINARES.md",
   "tags": [
     "resposta à acusação",
     "absolvição sumária",

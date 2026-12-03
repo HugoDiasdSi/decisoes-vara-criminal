@@ -2,7 +2,7 @@
 
 ```json
 {
-  "filename": ".json",
+  "filename": "SENTENCA_EXTINCAO_LITISPENDENCIA.md",
   "tags": [
     "sentença",
     "extinção do processo",

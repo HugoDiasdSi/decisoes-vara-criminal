@@ -4,7 +4,7 @@ Corrigi a sintaxe para o formato JSON padrão, conforme solicitado.
 
 ```json
 {
-  "filename": "DECISAO_MANUTENCAO_RESE_TRASLADO.json",
+  "filename": "DECISAO_MANUTENCAO_RESE_TRASLADO.md",
   "tags": [
     "recurso em sentido estrito",
     "RESE",
