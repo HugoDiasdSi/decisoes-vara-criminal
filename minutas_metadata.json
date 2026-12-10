@@ -1014,5 +1014,24 @@
       "processo zumbi"
     ],
     "descricao": "Modelo de sentença que reconhece a nulidade da citação por edital devido a falhas nas diligências (erro de nome/endereço ignorado), anula a suspensão do processo e decreta a extinção da punibilidade pela prescrição virtual (antecipada/em perspectiva) por falta de interesse de agir."
+  },
+  {
+    "filename": "DESPACHO_QUEIXA_CRIME_AUDIENCIA_RECONCILIACAO_ART_520_CPP.md",
+    "tags": [
+      "despacho",
+      "decisão",
+      "queixa-crime",
+      "crimes contra a honra",
+      "calúnia",
+      "difamação",
+      "injúria",
+      "audiência de reconciliação",
+      "audiência preliminar",
+      "art. 520 cpp",
+      "gratuidade da justiça",
+      "justiça gratuita",
+      "TJPE"
+    ],
+    "descricao": "Modelo padrão do magistrado para queixa-crime por crimes contra a honra (calúnia, difamação e injúria) quando regulares a procuração com poderes especiais (art. 44 do CPP) e as custas ou o pedido de gratuidade da justiça: defere a gratuidade (bloco condicional) e designa audiência de tentativa de reconciliação nos termos do art. 520 do CPP, com campos abertos para data e horário (__/__/____, às __h__) e bloco do QR Code após a assinatura no .html."
   }
 ]
