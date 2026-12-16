@@ -11,19 +11,6 @@
     "descricao": "Modelo de decisão que determina o arquivamento de inquérito policial antigo devido à inércia do Ministério Público em oferecer denúncia ou requerer arquivamento, fundamentando na existência de tramitação direta entre MP e Polícia."
   },
   {
-    "filename": "CONCESSAO_LIBERDADE_PROVISORIA_COM_CAUTELARES.md",
-    "tags": [
-      "liberdade provisória",
-      "medidas cautelares",
-      "prisão preventiva",
-      "desproporcionalidade",
-      "ANPP",
-      "tráfico de drogas",
-      "decisão"
-    ],
-    "descricao": "Modelo de decisão que, reavaliando prisão preventiva decretada em audiência de custódia, concede liberdade provisória com medidas cautelares, por entender a custódia desproporcional, considerando a primariedade, a quantidade de droga e a provável incidência do tráfico privilegiado e do ANPP."
-  },
-  {
     "filename": "CUMPRIMENTO_ACORDAO.md",
     "tags": [
       "cumprimento de acórdão",
@@ -258,18 +245,6 @@
     "descricao": "Modelo de decisão que declina da competência para a Vara de Violência Doméstica em casos de crimes contra crianças e adolescentes, com base no entendimento consolidado pelo STJ no EAREsp n. 2.099.532/RJ e jurisprudência posterior, independentemente do gênero da vítima ou do contexto doméstico."
   },
   {
-    "filename": "INDEFERIMENTO_LIBERDADE_PROVISORIA_EXCESSO_PRAZO_SUMULA_52.md",
-    "tags": [
-      "indeferimento",
-      "liberdade provisória",
-      "excesso de prazo",
-      "súmula 52 stj",
-      "instrução encerrada",
-      "decisão"
-    ],
-    "descricao": "Modelo de decisão que indefere pedido de liberdade provisória fundado em excesso de prazo, aplicando o entendimento da Súmula 52 do STJ, por já estar encerrada a instrução criminal, pendente apenas a juntada de laudo."
-  },
-  {
     "filename": "INDEFERIMENTO_NULIDADE_E_DETERMINACOES_FINAIS.md",
     "tags": [
       "indeferimento",
@@ -281,18 +256,6 @@
       "decisão"
     ],
     "descricao": "Modelo de decisão que indefere pedidos da defesa para anular atos processuais por deficiência de defesa, com base na ausência de demonstração de prejuízo concreto, e determina a intimação das partes para alegações finais."
-  },
-  {
-    "filename": "INDEFERIMENTO_PRISAO_PREVENTIVA.md",
-    "tags": [
-      "indeferimento",
-      "prisão preventiva",
-      "ausência de fundamentos",
-      "decisão",
-      "habeas corpus",
-      "jurisprudência"
-    ],
-    "descricao": "Modelo de decisão que indefere pedido de prisão preventiva com base na ausência de fundamentos concretos, citando jurisprudência do STJ e STF sobre a excepcionalidade da medida e a insuficiência da gravidade abstrata do delito."
   },
   {
     "filename": "INDEFERIMENTO_QUEBRA_SIGILO_BANCARIO.md",
@@ -753,18 +716,6 @@
     "descricao": "Modelo de decisão para suscitar conflito negativo de competência entre Juízo Criminal Comum e Vara de Violência Doméstica, com base na conexão probatória e instrumental entre os delitos, mesmo que uma das vítimas não seja mulher no contexto da Lei Maria da Penha."
   },
   {
-    "filename": "decisao_-_indeferimento_de_liberdade_provisoria_-_nao_demonstrada_imprescindibilidade_da_presenca_do_pai_com_os_filhos_-_reincidente_especifico_e_quantidade_de_droga.md",
-    "tags": [
-      "revogação de prisão",
-      "prisão preventiva",
-      "prisão domiciliar",
-      "indeferimento",
-      "tráfico de drogas",
-      "decisão"
-    ],
-    "descricao": "Modelo de decisão que indefere pedido de revogação de prisão preventiva e/ou substituição por domiciliar, com base na ausência de comprovação da imprescindibilidade do réu para o cuidado dos filhos e na manutenção dos fundamentos da custódia (garantia da ordem pública e risco de reiteração)."
-  },
-  {
     "filename": "decisao_-_restituicao_de_coisa_apreendida.md",
     "tags": [
       "restituição de coisa apreendida",
@@ -989,18 +940,6 @@
     "descricao": "Modelo de decisão que declina da competência à vara do Tribunal do Júri da comarca (em Camaragibe, a 1ª Vara Criminal) sempre que o crime imputado for doloso contra a vida, EM QUALQUER FASE — inquérito, pré-processual ou processual. A competência é absoluta e fixada em razão da matéria: a fase do feito é irrelevante. Alcança também as medidas cautelares requeridas, que por isso não são apreciadas antes do declínio. Para crime comum em fase pré-processual, o declínio é ao juízo de garantias (arts. 3º-B e 3º-C do CPP) — usar outro modelo. Decisão de praxe: texto curto, sem digressão."
   },
   {
-    "filename": "RECEBIMENTO_DENUNCIA_COM_RELAXAMENTO_PRISAO.md",
-    "tags": [
-      "recebimento de denúncia",
-      "relaxamento de prisão",
-      "excesso de prazo",
-      "tráfico de drogas",
-      "réu preso",
-      "decisão"
-    ],
-    "descricao": "Modelo de decisão que, em um único ato, recebe a denúncia, analisa o pedido de liberdade provisória e relaxa a prisão preventiva por excesso de prazo na conclusão do inquérito, aplicando medidas cautelares."
-  },
-  {
     "filename": "SENTENCA_NULIDADE_EDITAL_PRESCRICAO_VIRTUAL.md",
     "tags": [
       "nulidade citação edital",
@@ -1033,5 +972,66 @@
       "TJPE"
     ],
     "descricao": "Modelo padrão do magistrado para queixa-crime por crimes contra a honra (calúnia, difamação e injúria) quando regulares a procuração com poderes especiais (art. 44 do CPP) e as custas ou o pedido de gratuidade da justiça: defere a gratuidade (bloco condicional) e designa audiência de tentativa de reconciliação nos termos do art. 520 do CPP, com campos abertos para data e horário (__/__/____, às __h__) e bloco do QR Code após a assinatura no .html."
+  },
+  {
+    "filename": "CONCESSAO_LIBERDADE_PROVISORIA_COM_CAUTELARES.md",
+    "tags": [
+      "liberdade provisória",
+      "medidas cautelares",
+      "prisão preventiva",
+      "desproporcionalidade",
+      "ANPP",
+      "tráfico de drogas",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que, reavaliando prisão preventiva decretada em audiência de custódia, concede liberdade provisória com medidas cautelares, por entender a custódia desproporcional, considerando a primariedade, a quantidade de droga e a provável incidência do tráfico privilegiado e do ANPP."
+  },
+  {
+    "filename": "INDEFERIMENTO_LIBERDADE_PROVISORIA_EXCESSO_PRAZO_SUMULA_52.md",
+    "tags": [
+      "indeferimento",
+      "liberdade provisória",
+      "excesso de prazo",
+      "súmula 52 stj",
+      "instrução encerrada",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que indefere pedido de liberdade provisória fundado em excesso de prazo, aplicando o entendimento da Súmula 52 do STJ, por já estar encerrada a instrução criminal, pendente apenas a juntada de laudo."
+  },
+  {
+    "filename": "INDEFERIMENTO_PRISAO_PREVENTIVA.md",
+    "tags": [
+      "indeferimento",
+      "prisão preventiva",
+      "ausência de fundamentos",
+      "decisão",
+      "habeas corpus",
+      "jurisprudência"
+    ],
+    "descricao": "Modelo de decisão que indefere pedido de prisão preventiva com base na ausência de fundamentos concretos, citando jurisprudência do STJ e STF sobre a excepcionalidade da medida e a insuficiência da gravidade abstrata do delito."
+  },
+  {
+    "filename": "RECEBIMENTO_DENUNCIA_COM_RELAXAMENTO_PRISAO.md",
+    "tags": [
+      "recebimento de denúncia",
+      "relaxamento de prisão",
+      "excesso de prazo",
+      "tráfico de drogas",
+      "réu preso",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que, em um único ato, recebe a denúncia, analisa o pedido de liberdade provisória e relaxa a prisão preventiva por excesso de prazo na conclusão do inquérito, aplicando medidas cautelares."
+  },
+  {
+    "filename": "INDEFERIMENTO_REVOGACAO_PREVENTIVA_DOMICILIAR_IMPRESCINDIBILIDADE_FILHOS.md",
+    "tags": [
+      "revogação de prisão",
+      "prisão preventiva",
+      "prisão domiciliar",
+      "indeferimento",
+      "tráfico de drogas",
+      "decisão"
+    ],
+    "descricao": "Modelo de decisão que indefere pedido de revogação de prisão preventiva e/ou substituição por domiciliar, com base na ausência de comprovação da imprescindibilidade do réu para o cuidado dos filhos e na manutenção dos fundamentos da custódia (garantia da ordem pública e risco de reiteração)."
   }
 ]

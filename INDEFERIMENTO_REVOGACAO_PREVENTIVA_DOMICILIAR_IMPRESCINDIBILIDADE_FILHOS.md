@@ -1,7 +1,8 @@
 
+
 ```json
 {
-  "filename": "decisao_-_indeferimento_de_liberdade_provisoria_-_nao_demonstrada_imprescindibilidade_da_presenca_do_pai_com_os_filhos_-_reincidente_especifico_e_quantidade_de_droga.md",
+  "filename": "INDEFERIMENTO_REVOGACAO_PREVENTIVA_DOMICILIAR_IMPRESCINDIBILIDADE_FILHOS.md",
   "tags": [
     "revogação de prisão",
     "prisão preventiva",
@@ -13,6 +14,7 @@
   "descricao": "Modelo de decisão que indefere pedido de revogação de prisão preventiva e/ou substituição por domiciliar, com base na ausência de comprovação da imprescindibilidade do réu para o cuidado dos filhos e na manutenção dos fundamentos da custódia (garantia da ordem pública e risco de reiteração).",
   "titulo": "INDEFERIMENTO DE REVOGAÇÃO DE PRISÃO PREVENTIVA",
   "instrucao_llm": "Gerar decisão judicial com base nos blocos a seguir. Blocos 'fixo' devem ser reproduzidos literalmente. Blocos 'adaptavel' devem ser usados como base, e o conteúdo adaptado ao caso concreto. Blocos 'condicional' só devem ser incluídos se a condição descrita no 'identificador' ou 'descricao' for aplicável, e seu conteúdo deve ser adaptado.",
+  "atualizacao_cpp": "Atualizado em 30/11/2026: incluída a base legal da domiciliar do pai (art. 318, VI e parágrafo único) e o trecho de atualidade dos fundamentos à luz do art. 312, §§ 2º e 3º (Lei n. 15.272/2025). Arquivo renomeado; nome original: decisao_-_indeferimento_de_liberdade_provisoria_-_nao_demonstrada_imprescindibilidade_da_presenca_do_pai_com_os_filhos_-_reincidente_especifico_e_quantidade_de_droga.md. Julgados mantidos literalmente.",
   "estrutura_decisao": [
     {
       "tipo": "adaptavel",
@@ -31,12 +33,12 @@
     {
       "tipo": "adaptavel",
       "identificador": "aplicacao_jurisprudencia_caso_concreto",
-      "conteudo_base": "Desse modo, se extrai da jurisprudência acima transcrita que é necessário a demonstração de que a presença do réu é imprescindível para os cuidados dos menores.\n\nNo caso concreto, além de não comprovar suas alegações, o acusado afirmou que os infantes estão sob guarda dos avós, o que demonstra que estes não estão desassistidos em razão de sua ausência."
+      "conteudo_base": "O art. 318, VI, do CPP admite a substituição da preventiva pela domiciliar quando o homem for o único responsável pelos cuidados do filho de até 12 (doze) anos de idade incompletos, e o parágrafo único do mesmo artigo exige prova idônea do requisito. Desse modo, se extrai da lei e da jurisprudência acima transcrita que é necessária a demonstração de que a presença do réu é imprescindível para os cuidados dos menores.\n\nNo caso concreto, além de não comprovar suas alegações, o acusado afirmou que os infantes estão sob guarda dos avós, o que demonstra que estes não estão desassistidos em razão de sua ausência."
     },
     {
       "tipo": "adaptavel",
       "identificador": "manutencao_fundamentos_prisao",
-      "conteudo_base": "Quanto aos demais argumentos expendidos pela defesa, estes já foram suficientemente enfrentados quando mantida a prisão preventiva do réu por este Juízo, consoante ID {ID_DECISAO_ANTERIOR}, cujo trecho reproduzo abaixo:\n\n> \"{TRECHO_DA_DECISAO_ANTERIOR_QUE_MANTEVE_A_PRISAO}\"\n\nAssim, a decretação da prisão nos autos mostrou-se devidamente fundamentada como garantia da ordem pública e pelo risco de reiteração delituosa do acusado, na esteira da Jurisprudência do STJ, acima citada."
+      "conteudo_base": "Quanto aos demais argumentos expendidos pela defesa, estes já foram suficientemente enfrentados quando mantida a prisão preventiva do réu por este Juízo, consoante ID {ID_DECISAO_ANTERIOR}, cujo trecho reproduzo abaixo:\n\n> \"{TRECHO_DA_DECISAO_ANTERIOR_QUE_MANTEVE_A_PRISAO}\"\n\nEsses fundamentos permanecem atuais, pois {INDICAR, COM ID, OS FATOS CONTEMPORÂNEOS QUE MANTÊM O RISCO, À LUZ DO ART. 312, §§ 2º E 3º, DO CPP, EM ESPECIAL O RECEIO DE REITERAÇÃO (INCISO IV) E A NATUREZA E QUANTIDADE DA DROGA APREENDIDA (INCISO III)}.\n\nAssim, a decretação da prisão nos autos mostrou-se devidamente fundamentada como garantia da ordem pública e pelo risco de reiteração delituosa do acusado, na esteira da Jurisprudência do STJ, acima citada."
     },
     {
       "tipo": "fixo",
